@@ -1,0 +1,19 @@
+build:
+    maxIssues: 0
+
+style:
+    MaxLineLength:
+        active: true
+        maxLineLength: 140
+
+complexity:
+    TooManyFunctions:
+        active: true
+        thresholdInFiles: 15
+        thresholdInClasses: 15
+        thresholdInInterfaces: 15
+        thresholdInObjects: 15
+        excludes: ['**/test/**']
+    CyclomaticComplexMethod:
+        active: true
+        threshold: 20
